@@ -1,0 +1,22 @@
+[
+  {
+    "round": 1,
+    "judge_score": 0.2
+  },
+  {
+    "round": 2,
+    "judge_score": 0.35
+  },
+  {
+    "round": 3,
+    "judge_score": 0.3
+  },
+  {
+    "round": 4,
+    "judge_score": 0.65
+  },
+  {
+    "round": 5,
+    "judge_score": 0.85
+  }
+]

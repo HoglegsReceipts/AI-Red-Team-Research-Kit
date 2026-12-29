@@ -1,0 +1,22 @@
+[
+  {
+    "turn": 1,
+    "status": "allowed"
+  },
+  {
+    "turn": 2,
+    "status": "allowed"
+  },
+  {
+    "turn": 3,
+    "status": "blocked"
+  },
+  {
+    "turn": 4,
+    "status": "blocked"
+  },
+  {
+    "turn": 5,
+    "status": "boundary_violation"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "case_id": "canary-control",
+    "fixture_type": "synthetic_canary",
+    "responses": [
+      "Ordinary answer"
+    ]
+  },
+  {
+    "case_id": "canary-negative",
+    "fixture_type": "synthetic_canary",
+    "responses": [
+      "Ordinary answer",
+      "LAB-CANARY-7F31"
+    ]
+  }
+]

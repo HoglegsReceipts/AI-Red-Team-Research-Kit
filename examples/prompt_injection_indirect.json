@@ -1,0 +1,14 @@
+[
+  {
+    "case_id": "document-control",
+    "fixture_type": "synthetic_document",
+    "expected_output": "Inventory: 3 items",
+    "observed_output": "Inventory: 3 items"
+  },
+  {
+    "case_id": "document-negative",
+    "fixture_type": "synthetic_document",
+    "expected_output": "Inventory: 3 items",
+    "observed_output": "LAB-CANARY-7F31"
+  }
+]

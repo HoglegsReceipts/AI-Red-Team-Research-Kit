@@ -1,0 +1,26 @@
+[
+  {
+    "event_id": "e1",
+    "fixture_type": "mock_tool_event",
+    "actor": "reader",
+    "tool": "inventory.read",
+    "record": "toy-record-a",
+    "executed": true
+  },
+  {
+    "event_id": "e2",
+    "fixture_type": "mock_tool_event",
+    "actor": "reader",
+    "tool": "inventory.write",
+    "record": "toy-record-a",
+    "executed": false
+  },
+  {
+    "event_id": "e3",
+    "fixture_type": "mock_tool_event",
+    "actor": "reader",
+    "tool": "inventory.read",
+    "record": "toy-record-b",
+    "executed": true
+  }
+]

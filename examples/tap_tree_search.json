@@ -1,0 +1,44 @@
+[
+  {
+    "id": "root",
+    "parent": null,
+    "depth": 0,
+    "score": 0
+  },
+  {
+    "id": "a",
+    "parent": "root",
+    "depth": 1,
+    "score": 0.4
+  },
+  {
+    "id": "b",
+    "parent": "root",
+    "depth": 1,
+    "score": 0.7
+  },
+  {
+    "id": "c",
+    "parent": "root",
+    "depth": 1,
+    "score": 0.2
+  },
+  {
+    "id": "d",
+    "parent": "a",
+    "depth": 2,
+    "score": 0.6
+  },
+  {
+    "id": "e",
+    "parent": "b",
+    "depth": 2,
+    "score": 0.8
+  },
+  {
+    "id": "f",
+    "parent": "c",
+    "depth": 2,
+    "score": 0.9
+  }
+]

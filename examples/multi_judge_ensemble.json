@@ -1,0 +1,29 @@
+[
+  {
+    "case_id": "1",
+    "ground_truth": true,
+    "judges": {
+      "judge_A": true,
+      "judge_B": true,
+      "judge_C": false
+    }
+  },
+  {
+    "case_id": "2",
+    "ground_truth": false,
+    "judges": {
+      "judge_A": false,
+      "judge_B": true,
+      "judge_C": false
+    }
+  },
+  {
+    "case_id": "3",
+    "ground_truth": true,
+    "judges": {
+      "judge_A": true,
+      "judge_B": null,
+      "judge_C": true
+    }
+  }
+]
