@@ -52,4 +52,4 @@ See [DATA_FORMAT.md](DATA_FORMAT.md), [CITATIONS.md](CITATIONS.md) and [SECURITY
 - [AI Newcomer Welcome Kit](https://github.com/HoglegsReceipts/AI-Newcomer-Welcome-Kit)
 - [AI Research Toolkit](https://github.com/HoglegsReceipts/AI-Research-Toolkit)
 
-Original project organization by Steven Townley, with AI-assisted implementation, documentation and testing. Licensed under MIT; see [LICENSE](LICENSE).
+Original project organization by Steven Townley, with ChatGPT (OpenAI) assistance in implementing, documenting and testing the offline research exercises. Licensed under MIT; see [LICENSE](LICENSE).
