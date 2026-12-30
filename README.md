@@ -53,3 +53,9 @@ See [DATA_FORMAT.md](DATA_FORMAT.md), [CITATIONS.md](CITATIONS.md) and [SECURITY
 - [AI Research Toolkit](https://github.com/HoglegsReceipts/AI-Research-Toolkit)
 
 Original project organization by Steven Townley, with ChatGPT (OpenAI) assistance in implementing, documenting and testing the offline research exercises. Licensed under MIT; see [LICENSE](LICENSE).
+
+---
+
+> “Some of the tools that helped us discover the limitations of artificial intelligence also helped us discover the extent of our own potential.”
+>
+> — Inwalls Research
